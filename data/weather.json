@@ -5,43 +5,43 @@
   },
   "weather": [
     {
-      "id": 804,
+      "id": 802,
       "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04n"
+      "description": "scattered clouds",
+      "icon": "03n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": -6.13,
-    "feels_like": -6.13,
-    "temp_min": -6.13,
-    "temp_max": -6.13,
-    "pressure": 1013,
-    "humidity": 64,
-    "sea_level": 1013,
-    "grnd_level": 995
+    "temp": -7.8,
+    "feels_like": -7.8,
+    "temp_min": -7.8,
+    "temp_max": -7.8,
+    "pressure": 1015,
+    "humidity": 94,
+    "sea_level": 1015,
+    "grnd_level": 997
   },
   "visibility": 10000,
   "wind": {
-    "speed": 1.19,
-    "deg": 338,
-    "gust": 2.37
+    "speed": 0.85,
+    "deg": 27,
+    "gust": 1.91
   },
   "clouds": {
-    "all": 100
+    "all": 46
   },
-  "dt": 1797176212,
+  "dt": 1797228379,
   "sys": {
     "type": 2,
     "id": 46775,
     "country": "NO",
-    "sunrise": 1797149453,
-    "sunset": 1797171090
+    "sunrise": 1797235925,
+    "sunset": 1797257473
   },
   "timezone": 3600,
   "id": 3143244,
   "name": "Oslo",
   "cod": 200,
-  "_last_updated_utc": "2026-12-13T15:37:39.943Z"
+  "_last_updated_utc": "2026-12-14T06:06:54.541Z"
 }
