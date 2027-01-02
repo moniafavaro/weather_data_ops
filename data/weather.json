@@ -8,30 +8,30 @@
       "id": 804,
       "main": "Clouds",
       "description": "overcast clouds",
-      "icon": "04n"
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
     "temp": -0.91,
-    "feels_like": -4.56,
+    "feels_like": -4.49,
     "temp_min": -2.26,
     "temp_max": 0.14,
-    "pressure": 987,
+    "pressure": 990,
     "humidity": 81,
-    "sea_level": 987,
-    "grnd_level": 969
+    "sea_level": 990,
+    "grnd_level": 972
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.96,
-    "deg": 35,
-    "gust": 5.8
+    "speed": 2.89,
+    "deg": 43,
+    "gust": 5.97
   },
   "clouds": {
-    "all": 98
+    "all": 100
   },
-  "dt": 1798865717,
+  "dt": 1798895318,
   "sys": {
     "type": 2,
     "id": 2094972,
@@ -43,5 +43,5 @@
   "id": 3143244,
   "name": "Oslo",
   "cod": 200,
-  "_last_updated_utc": "2027-01-02T05:05:01.112Z"
+  "_last_updated_utc": "2027-01-02T13:08:38.789Z"
 }
